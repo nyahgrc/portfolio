@@ -24,9 +24,18 @@ icons.forEach(icon => {
 
     icon.addEventListener("click", () => {
 
+        // Redirect Graphic Design to Canva
+        if (icon.dataset.window === "design-window") {
+
+            window.open("https://liborioonline.my.canva.site/", "_blank");
+
+            return;
+
+        }
+
         const target = document.getElementById(icon.dataset.window);
 
-        if(target){
+        if (target) {
 
             target.classList.remove("hidden");
 
