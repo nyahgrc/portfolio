@@ -38,6 +38,12 @@ icons.forEach(icon => {
 
 });
 
+//Open the explore button function
+
+document.getElementById("explore-btn").addEventListener("click", function () {
+    document.getElementById("paint-window").classList.add("hidden");
+    document.getElementById("projects-window").classList.remove("hidden");
+});
 
 // =========================
 // CLOSE BUTTONS
